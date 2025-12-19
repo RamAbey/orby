@@ -9,9 +9,11 @@ import SwiftUI
 
 @main
 struct orbyApp: App {
+    @StateObject private var store = UsageStore()
+    
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            RootView().environmentObject(store)
         }
     }
 }
